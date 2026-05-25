@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">CPUWakeLock</string>
+    <string name="notif_channel_name">Foreground Service</string>
+    <string name="notif_channel_description">Notification for run in background.</string>
+    <string name="notif_fgsvc_title">CPU Wakelock is enabled</string>
+    <string name="notif_fgsvc_desc">Tap this notification to stop wakelock.</string>
+</resources>
